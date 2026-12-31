@@ -18,16 +18,6 @@ limiting comparisons. Long excerpts from the supplied gln and Riemann source
 snapshots are retained as attributed comments with provenance paths in every
 module.
 
-This package is satire. The corpus totals exactly 20,270,101 source lines and
-does not prove Goldbach's conjecture. Its only mathematical claims are the
-public Goldbach definitions, conditional interfaces, and checked finite cases.
-Long technical passages are attributed excerpts from gln and the Riemann
-snapshot, retained as comments with provenance paths.
-
-The anonymous release is a parody of attribution and scale. The labels
-"Claude Fable 5.2" and "GPT-6.3 Astra" are fictional performers, not claims
-about real model authorship.
-
 ## Artifact status
 
 - Release: `v20270101`
@@ -123,4 +113,16 @@ The large archive is a GitHub Release asset, not a file in the Git history.
 `ATTRIBUTION.md` records excerpt provenance and the fictional coauthorship
 labels. `LICENSE-gln` carries the Apache-2.0 text for excerpts from
 <https://github.com/constantterm/gln>.
+
+## Project notice
+
+This package is satire. The corpus totals exactly 20,270,101 source lines and
+does not prove Goldbach's conjecture. Its only mathematical claims are the
+public Goldbach definitions, conditional interfaces, and checked finite cases.
+Long technical passages are attributed excerpts from gln and the Riemann
+snapshot, retained as comments with provenance paths.
+
+The anonymous release is a parody of attribution and scale. The labels
+"Claude Fable 5.2" and "GPT-6.3 Astra" are fictional performers, not claims
+about real model authorship.
 
